@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clauseguard"
+version = "1.0.0"
+description = "Multi-layer contract risk analysis CLI — extract, score, detect, synthesise."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ClauseGuard contributors" }]
+dependencies = [
+    "pydantic>=2.6,<3",
+    "litellm>=1.40,<2",
+    "pdfplumber>=0.10,<0.12",
+    "rich>=13.7,<14",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+clauseguard = "clauseguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["clauseguard*"]
+exclude = ["tests*", "full_contracts_pdf*", "outputs*", ".clauseguard_cache*"]

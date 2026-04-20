@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# ClauseGuard pipeline cache
+.clauseguard_cache/
+
+# Outputs (root-only; test-fixture outputs are preserved via their .gitkeep)
+/outputs/
+tests/outputs/*
+!tests/outputs/.gitkeep
+
+# CUAD contract corpus (hundreds of MB, downloaded separately)
+full_contracts_pdf/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env — ignore everything except the committed template
+.env
+.env.*
+!.env.example
+
+# Conda (local envs, never commit)
+envs/
