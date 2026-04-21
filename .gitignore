@@ -16,10 +16,11 @@ pip-wheel-metadata/
 # ClauseGuard pipeline cache
 .clauseguard_cache/
 
-# Outputs (root-only; test-fixture outputs are preserved via their .gitkeep)
+# Outputs (root-only)
 /outputs/
-tests/outputs/*
-!tests/outputs/.gitkeep
+
+# Tests — local-only scaffolding for now, not published
+tests/
 
 # CUAD contract corpus (hundreds of MB, downloaded separately)
 full_contracts_pdf/

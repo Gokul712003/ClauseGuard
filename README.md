@@ -5,7 +5,6 @@
 ![LiteLLM](https://img.shields.io/badge/litellm-model--agnostic-5E3BFF)
 ![Rich](https://img.shields.io/badge/rich-terminal-FC6D26)
 ![pdfplumber](https://img.shields.io/badge/pdfplumber-PDF-4B8BBE)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 Multi-layer contract-risk analysis as a single command.
 
@@ -113,6 +112,6 @@ Be aware of these before trusting a ClauseGuard report for anything that matters
 - **PDF parsing assumes selectable text.** Scanned image-only PDFs will emit `[PAGE n — SCANNED, TEXT UNAVAILABLE]` markers and the pipeline will still run, but the agents have nothing to work with on those pages. Pre-OCR your PDFs if this is your corpus.
 - **Cache is filename/hash keyed, not prompt-version keyed.** If you change an agent prompt and want a fresh run, pass `--no-cache` or delete the relevant stage file under `.clauseguard_cache/<md5>/`.
 
-## License
+## Acknowledgements
 
-MIT. See `LICENSE` if present; otherwise treat as MIT unless a project-root `LICENSE` file says otherwise.
+The standards knowledge base and the contract corpus used to validate the four agents draw on the [Atticus Open Contract Dataset (AOK beta)](https://www.kaggle.com/datasets/konradb/atticus-open-contract-dataset-aok-beta) published on Kaggle by Konrad Banachewicz. ClauseGuard's `CONTRACT_TYPE_KEYWORDS`, `StandardClauseSet`, and `CRITICAL_CLAUSES_BY_TYPE` tables were iterated against sponsorship, manufacturing, franchise, employment, NDA, IP-licence, and service contracts drawn from that corpus; the AOK authors' clause-taxonomy work made the deterministic post-processing in Agents 1–3 tractable.
